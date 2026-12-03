@@ -11,9 +11,9 @@ export default function Header({ repo, dataVersion }: Props) {
           <h1>Elden Ring Damage Calculator</h1>
           <span
             className="version-badge"
-            title={`Weapon data from Elden Ring patch ${dataVersion}`}
+            title={`Weapon data from Elden Ring patch ${dataVersion} (includes Shadow of the Erdtree)`}
           >
-            Patch {dataVersion}
+            Patch {dataVersion} · Shadow of the Erdtree
           </span>
         </div>
         <p className="subtitle">Compare weapons with shared attributes, or compare two configurations of the same weapon.</p>

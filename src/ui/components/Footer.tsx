@@ -23,7 +23,7 @@ export default function Footer({ repo, dataVersion }: Props) {
         </nav>
         <nav aria-label="Credits">
           <h3>Credits and data</h3>
-          <p className="footer-data-version">Weapon data · Patch {dataVersion}</p>
+          <p className="footer-data-version">Weapon data · Patch {dataVersion} (includes Shadow of the Erdtree)</p>
           <p>
             Data and scaling-curve evaluation from{" "}
             <a href="https://github.com/ThomasJClark/elden-ring-weapon-calculator">elden-ring-weapon-calculator</a>
